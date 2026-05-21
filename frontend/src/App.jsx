@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import 'water.css/out/water.css'; 
 
 export default function App() {
-  const API_URL = 'http://localhost:5000/api/v1';
+  const API_URL = import.meta.env.VITE_API_URL;
 
   // --- STATE MANAGEMENT ---
   const [token, setToken] = useState(localStorage.getItem('token') || '');
